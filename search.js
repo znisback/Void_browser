@@ -1,0 +1,1 @@
+export function normalizeInput(value){const raw=value.trim();if(!raw)return '';if(/^https?:\/\//i.test(raw))return raw;if(/^(localhost|\d{1,3}(\.\d{1,3}){3})(:\d+)?([/].*)?$/i.test(raw)||/^[\w-]+(\.[\w-]+)+(:\d+)?([/].*)?$/i.test(raw))return 'https://'+raw;return 'https://duckduckgo.com/?q='+encodeURIComponent(raw)}
